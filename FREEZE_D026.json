@@ -1,0 +1,16 @@
+{
+ "files": {
+  "expected_d026.json": "e6e42897e878c81624507aed50cf647d822f03744060fd1744e5735fe9046b5e",
+  "fixtures/ledger.json": "4943e2db045c6d7740e9fe5c7b4a80e70b485f08b20ff2a227b090760aecd138",
+  "fixtures/policies.json": "8e53c8e9af709b5fee557190772ba66119485dd09234609a3dbf0e1741f3d0c6",
+  "fixtures/statement_evidence.json": "1ef8e6f67e4fe1e904cfb7035381155eb04606580be77f94caf9963ab0fdce50",
+  "fixtures/trust.json": "78593c2717fae004c750db9294dcd2a0007498b90d74bc16997278323da25d10",
+  "fixtures/witness_evidence.json": "0ecad335f1238d89a54abc58def4c078d48859ba3f1d3227ec9539a7c1039748",
+  "src/generate26.py": "20cf7c5e00158abeea3524ff508e0ae0c3fbcc88189f402f147b7fdb9c13789d",
+  "src/primitives.py": "f08f04eed570dcfe8646737d9acda40908f153c985842e57602af5a68df6365a",
+  "src/run26.py": "270257ad061754f2cc63b5067a377f351e10b4036612ffde53d92d16d5a7c5d9",
+  "src/verifier26.py": "807168bd2931c5b1fe002954733207f23f7b97cc1badb6e5df1c8ebdde3395fc"
+ },
+ "frozen_at_utc": "2026-12-03T21:27:07+00:00",
+ "note": "Written by the runner before any D0.2.6 execution. Timestamp is the local clock; publish this file's sha256 externally for independent chronology."
+}
