@@ -1,0 +1,16 @@
+{
+ "files": {
+  "expected_d025.json": "531d5a53177f5424199207647d2f5aac1912b28a95d07b180d5782f2e54783b8",
+  "fixtures/ledger.json": "4943e2db045c6d7740e9fe5c7b4a80e70b485f08b20ff2a227b090760aecd138",
+  "fixtures/policies.json": "0473073e1575584772c2c30173f7d9462c5329477265d82243f6f80b5ae14218",
+  "fixtures/statement_evidence.json": "1ef8e6f67e4fe1e904cfb7035381155eb04606580be77f94caf9963ab0fdce50",
+  "fixtures/trust.json": "78593c2717fae004c750db9294dcd2a0007498b90d74bc16997278323da25d10",
+  "fixtures/witness_evidence.json": "3713b4717042efebf29a63257874a28a4ac5560d55ee0147e4394aa863db711b",
+  "src/generate25.py": "1282c43b72d51dcab61d11f62bdd505208b56915cf33e16e5e56d58c024c4bb7",
+  "src/primitives.py": "f08f04eed570dcfe8646737d9acda40908f153c985842e57602af5a68df6365a",
+  "src/run25.py": "72957687565b155cf8c5c77317ba4e51f0481cabdeca646bf3faa2ba27457b17",
+  "src/verifier25.py": "f8fa1f37cadf56968ca0ac8476b8cab54b511a2a861f3c54c862eb9ecbf9229a"
+ },
+ "frozen_at_utc": "2026-12-03T20:45:12+00:00",
+ "note": "Written by the runner before any D0.2.5 execution. Timestamp is the local clock; publish this file's sha256 externally for independent chronology."
+}
