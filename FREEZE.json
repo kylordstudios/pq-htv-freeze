@@ -1,0 +1,11 @@
+{
+ "files": {
+  "expected_d024.json": "bbba4cb60d3a33662e03a4b734933907a804dd67f0b5176ab6bd5ceb522f057a",
+  "src/generate24.py": "b2fdfcbfc8ef9d5401191b94d5bc0898e616c359ddf2bc439a43bc241bb04d95",
+  "src/primitives.py": "f08f04eed570dcfe8646737d9acda40908f153c985842e57602af5a68df6365a",
+  "src/run24.py": "70654ead57ee833bb7ee38fbcfd4394b60379d4ef52b8e5309f24c762198d6bb",
+  "src/verifier24.py": "db26056e9be8bd3ce48b5e23ff59eb0222c81773a7a2bc4ebbb28a32197d57e5"
+ },
+ "frozen_at_utc": "2026-12-03T19:43:46+00:00",
+ "note": "Written by the runner before any D0.2.4 execution. Timestamp is the local clock; publish this file's sha256 externally for independent chronology."
+}
